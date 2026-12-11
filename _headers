@@ -1,0 +1,8 @@
+# Keep Cloudflare Pages hostnames out of search indexes.
+# :project and :version each match a single hostname label, so
+# teaguesbbq.com, www.teaguesbbq.com, and other custom domains are not matched.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
